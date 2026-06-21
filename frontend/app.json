@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "CGL Prep",
+    "slug": "cgl-prep",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "cglprep",
+    "userInterfaceStyle": "light",
+    "splash": { "resizeMode": "contain", "backgroundColor": "#161A2E" },
+    "assetBundlePatterns": ["**/*"],
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.cglprep.app" },
+    "android": {
+      "package": "com.cglprep.app",
+      "adaptiveIcon": { "backgroundColor": "#3340C4" }
+    }
+  }
+}

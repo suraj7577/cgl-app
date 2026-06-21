@@ -1,0 +1,48 @@
+{
+  "_note": "Cut-offs are OFFICIAL SSC CGL 2024 final result (declared Mar 2025), ranking on Tier 2 Paper 1 (out of 390). The score->rank curve is ESTIMATED but anchored to those cut-offs and the ~187,118 Tier-2-eligible pool. Tier 1 is qualifying-only; its rank is indicative. Replace points with an official marks-vs-rank list if available.",
+  "year": 2025,
+  "source": "SSC CGL 2024 final result / cut-offs (ssc.gov.in)",
+  "t1": {
+    "candidates": 2500000,
+    "maxScore": 200,
+    "qualifyingOnly": true,
+    "points": [
+      { "score": 195, "rank": 20 },
+      { "score": 185, "rank": 350 },
+      { "score": 175, "rank": 2000 },
+      { "score": 165, "rank": 7000 },
+      { "score": 158, "rank": 18000 },
+      { "score": 150, "rank": 40000 },
+      { "score": 140, "rank": 110000 },
+      { "score": 130, "rank": 230000 },
+      { "score": 115, "rank": 560000 },
+      { "score": 100, "rank": 1000000 },
+      { "score": 80, "rank": 1700000 },
+      { "score": 0, "rank": 2500000 }
+    ],
+    "cutoffs": { "General": 150, "OBC": 145, "EWS": 142, "SC": 135, "ST": 130 }
+  },
+  "t2p1": {
+    "candidates": 187118,
+    "maxScore": 390,
+    "points": [
+      { "score": 365, "rank": 20 },
+      { "score": 350, "rank": 400 },
+      { "score": 340, "rank": 1500 },
+      { "score": 330, "rank": 4500 },
+      { "score": 322.77, "rank": 9000 },
+      { "score": 310, "rank": 16000 },
+      { "score": 306.28, "rank": 20000 },
+      { "score": 295, "rank": 30000 },
+      { "score": 285.46, "rank": 38000 },
+      { "score": 270, "rank": 52000 },
+      { "score": 266.5, "rank": 57000 },
+      { "score": 240, "rank": 85000 },
+      { "score": 210, "rank": 112000 },
+      { "score": 180, "rank": 138000 },
+      { "score": 120, "rank": 170000 },
+      { "score": 0, "rank": 187118 }
+    ],
+    "cutoffs": { "General": 322.77, "OBC": 306.28, "EWS": 300.04, "SC": 285.46, "ST": 266.5 }
+  }
+}

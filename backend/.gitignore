@@ -1,0 +1,7 @@
+node_modules/
+data/db.json
+.env
+data/cgl.db
+data/cgl.db-wal
+data/cgl.db-shm
+data/db.json
