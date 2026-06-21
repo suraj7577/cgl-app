@@ -7,8 +7,9 @@
     "maxScore": 200,
     "qualifyingOnly": true,
     "points": [
+      { "score": 200, "rank": 1 },
       { "score": 195, "rank": 20 },
-      { "score": 185, "rank": 350 },
+      { "score": 185, "rank": 200 },
       { "score": 175, "rank": 2000 },
       { "score": 165, "rank": 7000 },
       { "score": 158, "rank": 18000 },
@@ -26,6 +27,7 @@
     "candidates": 187118,
     "maxScore": 390,
     "points": [
+      { "score": 390, "rank": 1 },
       { "score": 365, "rank": 20 },
       { "score": 350, "rank": 400 },
       { "score": 340, "rank": 1500 },
